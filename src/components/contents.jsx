@@ -1,11 +1,9 @@
-import image from "./images/pricelessit.png";
 import movies from "./images/Disney Clone.png";
-import oyawi from "./images/oyawiorgs.png";
-import chatcord from "./images/chatcord.png";
-import ipadress from "./images/ipaddress.png";
-import estaltech from "./images/estaltech.png";
-import meety from "./images/meety.png";
-import strapi from "./images/strapi.png";
+import hrm from "./images/hrm-dashbord.png";
+import linkedin from "./images/linkedin.png";
+import turner from "./images/john-turner-watches.png";
+
+import ticket from "./images/ticket generator.png";
 
 // links import
 import {
@@ -68,7 +66,7 @@ const CloudContent = [
 const Experiences = [
   {
     company: "Kindlegate Foundation(Volunteer)",
-    image: image,
+    
     position: "Frontend Developer",
     dates: "April 2024 - Date",
     description:
@@ -76,7 +74,7 @@ const Experiences = [
   },
   {
     company: "Edline Technologies Limited",
-    image: image,
+    
     position: "Frontend Engineer",
     dates: "September 2022 - Date",
     description:
@@ -84,7 +82,7 @@ const Experiences = [
   },
   {
     company: "Nebulous Solutions Limited",
-    image: image,
+    
     position: "Software Engineer",
     dates: "April 2022 - August 2022",
     description:
@@ -96,48 +94,52 @@ const PersonalProjects = [
   {
     name: "Disney Clone",
     images: movies,
-    description: "A movie listing app made with Reactjs and tmdb api.",
+    description:
+      "A fully responsive Disney+ clone built with React.js and integrated with the TMDB API for real-time movie content. Features include dynamic category-based listings, sleek UI, and Firebase for hosting and authentication.",
     link: "https://disney-2-0-clone-nextjs-14.vercel.app/",
   },
   {
-    name: "Shopit",
-    images: strapi,
+    name: "E-commerce",
+    images: turner,
     description:
       "An Ecommerce website built using Strapi and NextJs and GraphQl",
     link: "https://hng-stage2-task-kappa.vercel.app/",
   },
+  // {
+  //   name: "Meety",
+  //   images: meety,
+  //   description:
+  //     "A google clone app made with webrtc and socket.io to video call.",
+  //   link: "https://cause-shop-v-1-0.vercel.app/",
+  // },
+  // {
+  //   name: "E-commerce Store",
+  //   images: estaltech,
+  //   description:
+  //     "An ecommerce store to sell elecronics built using php and wordpress",
+  //   link: "https://product-list-with-cart-ruby.vercel.app/",
+  // },
   {
-    name: "Meety",
-    images: meety,
-    description:
-      "A google clone app made with webrtc and socket.io to video call.",
-    link: "https://cause-shop-v-1-0.vercel.app/",
-  },
-  {
-    name: "EstalTech",
-    images: estaltech,
-    description:
-      "An ecommerce store to sell elecronics built using php and wordpress",
-    link: "https://product-list-with-cart-ruby.vercel.app/",
-  },
-  {
-    name: "Oyawi Organization",
-    images: oyawi,
+    name: "HRM Dashboard",
+    images: hrm,
     description:
       "A non-governmental organization website built with wordpress and php",
     link: "https://hrm-dashboard-mini-pi.vercel.app/",
   },
+
   {
-    name: "Ip Adress Tracker",
-    images: ipadress,
-    description: "It tracks the location and isp of an ip adress",
-    link: "https://allanipadress.vercel.app",
+    name: "LinkedIn Clone",
+    images: linkedin,
+    description:
+      "A real-time LinkedIn-inspired social platform built using JavaScript and WebSockets. It features user authentication, live messaging, and a clean UI designed to simulate professional networking interactions.",
+    link: "https://linkedin-clone-2-0-zycu.vercel.app/",
   },
   {
-    name: "Chatcord",
-    images: chatcord,
-    description: "A chatting room created using websockets and javascript",
-    link: "https://linkedin-clone-2-0-zycu.vercel.app/",
+    name: "Conference Ticket Generator",
+    images: ticket, // Replace with actual image import
+    description:
+      "A sleek and dynamic web app that allows users to generate customized conference tickets with ease. Built using React and TailwindCSS, the app features real-time form input, instant preview, and downloadable ticket generation for seamless event branding.",
+    link: "https://conference-ticket-generator-jet.vercel.app/",
   },
 ];
 
