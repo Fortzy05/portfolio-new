@@ -1,11 +1,10 @@
 import React from "react";
-// TailwindCSS implementation (no CSS modules, no inline styles)
 import { PersonalProjects } from "../contents";
 
 export default function Project() {
   return (
     <section className="w-full">
-      {/* Local micro-reset for images and headings (safe alongside Tailwind) */}
+      
       <style>{`
         img { display:block; max-width:100%; height:auto; }
         h1,h2,h3,p { margin: 0; }

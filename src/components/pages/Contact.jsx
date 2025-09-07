@@ -1,56 +1,69 @@
 import React from "react";
-import fortune from "../images/fortune.jpg";
+import fortune from "../images/profile.jpeg";
 import { Links } from "../contents";
 import { VscLocation } from "react-icons/vsc";
 
 function Contact() {
   return (
-    <section className="bg-indigo-900 py-12 px-6">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
-        
-        {/* Left side */}
-        <div className="text-gray-100 flex flex-col max-w-lg">
-          <h2 className="text-4xl font-bold leading-snug md:text-3xl">
-            Reach Out to Me!
-          </h2>
+    <section
+      id="contact"
+      className="bg-gradient-to-br from-indigo-900 via-indigo-800 to-indigo-900 py-14 px-6"
+      aria-labelledby="contact-heading"
+    >
+      <div className="mx-auto max-w-7xl">
+        <div className="flex flex-col items-center gap-12 md:flex-row md:items-start md:justify-between">
 
-          <p className="text-lg mt-4 leading-relaxed md:text-base md:leading-snug text-gray-200">
-            Discuss a project or just want to say hi? My DMs are always open.
-          </p>
+          {/* Left: text + links */}
+          <div className="max-w-xl text-center md:text-left">
+            <h2
+              id="contact-heading"
+              className="text-4xl font-bold leading-tight text-gray-100 md:text-3xl"
+            >
+              Reach Out to Me!
+            </h2>
 
-          <div className="flex items-center gap-2 bg-white text-indigo-900 w-fit text-lg md:text-base px-3 py-2 rounded mt-6 shadow-sm">
-            <VscLocation className="text-xl" />
-            Lagos, Nigeria
+            <p className="mt-4 text-lg leading-relaxed text-gray-200 md:text-base md:leading-snug">
+              Discuss a project or just want to say hi? My DMs are always open.
+            </p>
+
+            <div className="mt-6 inline-flex items-center gap-2 rounded-md bg-white px-3 py-2 text-lg text-indigo-900 shadow-sm md:text-base">
+              <VscLocation className="text-xl" aria-hidden="true" />
+              <span>Lagos, Nigeria</span>
+            </div>
+
+            {/* Social links */}
+            <nav aria-label="Social links" className="mt-6">
+              <ul className="flex flex-wrap items-center justify-center gap-5 md:justify-start">
+                {Links?.map((link, idx) => (
+                  <li key={idx}>
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={link.name || "social link"}
+                      className="text-2xl text-gray-100 transition
+                                 hover:text-indigo-300 focus:outline-none
+                                 focus-visible:ring-2 focus-visible:ring-indigo-300
+                                 focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-900
+                                 rounded-sm"
+                    >
+                      <link.icons />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
 
-          {/* Social links */}
-          <ul className="flex gap-6 mt-6">
-            {Links.map((link, idx) => (
-              <li
-                key={idx}
-                className="text-2xl hover:scale-110 transition-transform"
-              >
-                <a
-                  target="_blank"
-                  rel="noreferrer"
-                  href={link.url}
-                  className="hover:text-indigo-400 transition-colors"
-                  aria-label={link.name || "social-link"}
-                >
-                  <link.icons />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Right side image */}
-        <div className="hidden md:block">
-          <img
-            src={fortune}
-            alt="Fortune Omorodion"
-            className="w-[350px] rounded-lg shadow-lg"
-          />
+          {/* Right: avatar */}
+          <div className="flex shrink-0 justify-center md:justify-end md:pt-2">
+            <img
+              src={fortune}
+              alt="Portrait of Fortune Omorodion"
+              loading="lazy"
+              className="h-[260px] w-[260px] rounded-full object-cover shadow-xl ring-2 ring-white/50"
+            />
+          </div>
         </div>
       </div>
     </section>

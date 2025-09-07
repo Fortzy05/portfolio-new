@@ -13,13 +13,14 @@ function Codes() {
         />
       </div>
       <div className={styles.codeitems}>
-        {PersonalProjects.map((code) => (
-          <div className={styles.item}>
+        {PersonalProjects.map((code,idx) => (
+          <div key={idx} className={styles.item}>
             <a href={code.link}>
               <Code
                 projimg={code.images}
                 projdesc={code.description}
                 projtitle={code.name}
+                projlink={code.link}
               />
             </a>
           </div>

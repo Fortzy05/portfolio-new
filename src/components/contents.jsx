@@ -2,7 +2,7 @@ import movies from "./images/Disney Clone.png";
 import hrm from "./images/hrm-dashbord.png";
 import linkedin from "./images/linkedin.png";
 import turner from "./images/john-turner-watches.png";
-
+import countries from "./images/countries.png"
 import ticket from "./images/ticket generator.png";
 
 // links import
@@ -123,7 +123,7 @@ const PersonalProjects = [
     name: "HRM Dashboard",
     images: hrm,
     description:
-      "A non-governmental organization website built with wordpress and php",
+      "HRM Dashboard",
     link: "https://hrm-dashboard-mini-pi.vercel.app/",
   },
 
@@ -136,11 +136,19 @@ const PersonalProjects = [
   },
   {
     name: "Conference Ticket Generator",
-    images: ticket, // Replace with actual image import
+    images: ticket, 
     description:
       "A sleek and dynamic web app that allows users to generate customized conference tickets with ease. Built using React and TailwindCSS, the app features real-time form input, instant preview, and downloadable ticket generation for seamless event branding.",
     link: "https://conference-ticket-generator-jet.vercel.app/",
   },
+ 
+   {
+      name: "Countries",
+      images: countries,
+      description: "A countries listing web app built with nextjs",
+      link: "https://github.com/Allan-1/Next-Countries",
+    },
+
 ];
 
 const Links = [
