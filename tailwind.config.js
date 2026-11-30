@@ -25,11 +25,18 @@ const config = {
     },
     extend: {
       colors: {
-        darkBg: "#15161B",
-        dark: "#1E1F23",
+        // rgb(11, 15, 13)
+        darkBg: "#0B0F0D",
+        // rgb(20, 25, 24)
+        dark: "#141918",
         darkOpaque: "#00000099",
         light: "#fafafa",
-        red: "#C81313",
+        // rgb(16, 185, 129)
+        emerald: "#10B981",
+        accent: "#10B981",
+        primary: "#10B981",
+        "primary-green": "#10B981",
+        "dark-primary": "#141918",
         ash: "#666874",
         darkAsh: "#66687442",
       },

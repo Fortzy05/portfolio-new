@@ -16,8 +16,7 @@ const Header = () => {
   const hideNav = false;
 
   const navBarLinks = [
-    { href: "/#about", text: "About Me", targetDescriptor: "#about" },
-    { href: "/#services", text: "Services", targetDescriptor: "#services" },
+    { href: "/#skills", text: "Skills", targetDescriptor: "#skills" },
     { href: "/#works", text: "Works", targetDescriptor: "#works" },
     { href: "/#contact", text: "Contact Me", targetDescriptor: "#contact" },
   ];
@@ -61,7 +60,7 @@ const Header = () => {
                       className="p-2"
                       onClick={() => setMenuOpen(false)}
                     >
-                      <XIcon className="size-5 text-red" />
+                      <XIcon className="size-5 text-emerald" />
                     </Button>
                   </div>
                   <nav>
@@ -125,7 +124,7 @@ function NavLink({ targetDescriptor, href, text, afterClick }: NavLinkProps) {
       {targetDescriptor ? (
         <Button
           variant="ghost"
-          className="hover:text-red"
+          className="hover:text-emerald"
           onClick={() => {
             const element = document.querySelector(targetDescriptor);
             afterClick?.();
@@ -136,7 +135,7 @@ function NavLink({ targetDescriptor, href, text, afterClick }: NavLinkProps) {
           {text}
         </Button>
       ) : (
-        <a href={href} className="hover:text-red">
+        <a href={href} className="hover:text-emerald">
           {text}
         </a>
       )}

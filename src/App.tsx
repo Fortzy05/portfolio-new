@@ -1,6 +1,5 @@
 import { BrowserRouter } from "react-router-dom";
 import Hero from "@/sections/Hero";
-// import About from "@/sections/About";
 import { Skills } from "@/sections/Skills";
 import { Projects } from "@/sections/Projects";
 import { Contact } from "@/sections/Contact";
@@ -14,7 +13,6 @@ function App() {
         <Header />
         <main className="w-full z-[1] mt-1">
           <Hero />
-          {/* <About /> */}
           <Skills />
           <Projects />
           <Contact />

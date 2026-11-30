@@ -86,7 +86,7 @@ function ProjectSingle({
         {/* <Image src={ img } alt={title} fill loading="eager" priority /> */}
       </div>
       <a href={liveLink} target="_blank" rel="noopener noreferrer">
-        <h3 className="text-red text-2xl lg:text-[32px] hover:underline hover:underline-offset-8 font-bold my-4">
+        <h3 className="text-emerald text-2xl lg:text-[32px] hover:underline hover:underline-offset-8 font-bold my-4">
           {title}
         </h3>
       </a>

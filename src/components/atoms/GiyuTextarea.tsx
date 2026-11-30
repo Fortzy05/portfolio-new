@@ -39,7 +39,7 @@ const GiyuTextarea = forwardRef<HTMLTextAreaElement, GiyuTextareaProps>(
         </div>
         <Textarea className={className} ref={ref} {...props} />
         {errors.length > 0 && (
-          <p className={cn('text-[0.875rem] font-medium text-red')}>{errors[0]}</p>
+          <p className={cn('text-[0.875rem] font-medium text-red-500')}>{errors[0]}</p>
         )}
       </label>
     );

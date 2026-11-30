@@ -1,6 +1,5 @@
 // import { FaGithub, FaLinkedin, FaTwitter, FaWhatsapp } from "react-icons/fa";
 import { FortzyButton } from "@/components/atoms/FortzyButton";
-// import { CircleLink } from "@/components/general/CircleLink";
 import { socialMediaLinks } from "@/lib/constants/data";
 import { Link } from "react-router-dom";
 const Hero = () => {
@@ -10,7 +9,7 @@ const Hero = () => {
         <div className="w-full max-w-[600px] flex flex-col gap-6 lg:gap-12">
           <div className="flex flex-col gap-10 font-montserrat text-light">
             <h1 className="text-[30px] md:text-[36px] font-bold leading-[110%]">
-              Hi, I&apos;m <span className="text-red">Omorodion Fortune</span>
+              Hi, I&apos;m <span className="text-emerald">Omorodion Fortune</span>
             </h1>
             <p className="font-poppins font-normal text-sm lg:text-base leading-[150%] tracking-normal">
               {/* A.K.A. <span className="text-red text-base lg:text-xl font-semibold">Codegiyu. </span> */}
@@ -44,10 +43,6 @@ const Hero = () => {
             </FortzyButton>
           </div>
 
-          {/* <div className="w-auto hidden lg:block">
-            <CircleLink activeIndex={1} />
-          </div> */}
-
           {/* <div className="flex gap-6 pt-8 text-gray-400">
             <a href="#" className="hover:text-white transition-colors text-2xl">
               <FaTwitter />
@@ -74,7 +69,7 @@ const Hero = () => {
               {/* Placeholder or actual image if available */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-20"></div>
               <img
-                src=""
+                src="/images/fortune.jpeg"
                 alt="Omorodion Fortune"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

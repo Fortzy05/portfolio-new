@@ -1,7 +1,7 @@
-import { SocialMediaLinkProps } from '@/sections/home/AboutSection';
-import { ContactDisplayProps } from '@/sections/home/ContactSection';
-import { SkillsBoxProps } from '@/sections/home/ServicesSection';
-import { ProjectSingleProps } from '@/sections/home/WorksSection';
+import type { SocialMediaLinkProps } from '@/sections/Hero';
+import type { ContactDisplayProps } from '@/sections/Contact';
+import type { SkillsBoxProps } from '@/sections/Skills';
+import type { ProjectSingleProps } from '@/sections/Projects';
 import { Phone } from 'lucide-react';
 
 export const socialMediaLinks: SocialMediaLinkProps[] = [

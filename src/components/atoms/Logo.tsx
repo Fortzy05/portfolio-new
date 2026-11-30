@@ -7,7 +7,7 @@ export const Logo = ({ size = 'large' }: { size?: 'small' | 'large' }) => {
         className={`text-white ${size === 'large' ? 'text-2xl' : 'text-xl'} font-semibold font-lobster leading-[100%]`}>
         <span className={`${size === 'large' ? 'text-4xl' : 'text-[1.625rem]'}`}>F</span>
        or
-        <span className="text-red">tune</span>
+        <span className="text-emerald">tune</span>
       </p>
     </Link>
   );

@@ -59,7 +59,7 @@ export const FortzyButton = ({
   const localRef = useRef<HTMLButtonElement>(null);
 
   const fullWrapClassName = cn(
-    `inline-block ${!!onDisabledClick && disabled ? 'cursor-pointer focus-visible:outline-primary/50 focus-visible:outline-1 outline-offset-2' : 'cursor-default'}`,
+    `inline-block ${!!onDisabledClick && disabled ? 'cursor-pointer focus-visible:outline-emerald/50 focus-visible:outline-1 outline-offset-2' : 'cursor-default'}`,
     size === 'full' ? 'w-full' : '',
     wrapClassName
   );

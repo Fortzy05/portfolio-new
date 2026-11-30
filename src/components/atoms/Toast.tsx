@@ -22,7 +22,7 @@ function Toast(props: ToastProps) {
 
   const bg = {
     success: 'bg-green-700',
-    error: 'bg-red',
+    error: 'bg-red-600',
     default: 'bg-ash',
   };
 
