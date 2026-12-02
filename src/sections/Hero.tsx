@@ -79,10 +79,10 @@ const Hero = () => {
       </div>
 
       {/* Decorative vertical line similar to reference */}
-      {/* <div className="absolute left-10 md:left-20 top-1/2 transform -translate-y-1/2 h-40 w-px bg-gradient-to-b from-transparent via-gray-600 to-transparent hidden xl:block">
+      <div className="absolute left-10 md:left-20 top-1/2 transform -translate-y-1/2 h-40 w-px bg-gradient-to-b from-transparent via-gray-600 to-transparent hidden xl:block">
         <div className="w-2 h-2 bg-accent rounded-full absolute top-0 -left-[3px] animate-pulse"></div>
         <div className="w-2 h-2 bg-gray-600 rounded-full absolute bottom-0 -left-[3px]"></div>
-      </div> */}
+      </div>
     </section>
   );
 };
